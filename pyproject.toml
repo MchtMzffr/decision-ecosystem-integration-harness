@@ -20,11 +20,11 @@ full = [
     "evaluation-calibration-core>=0.1,<0.2",
 ]
 gateway = [
-    "fastapi>=0.100",
+    "fastapi>=0.135.3",
     "uvicorn[standard]>=0.22",
 ]
 server = [
-    "fastapi>=0.100",
+    "fastapi>=0.135.3",
     "uvicorn[standard]>=0.22",
 ]
 
