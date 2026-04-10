@@ -21,11 +21,11 @@ full = [
 ]
 gateway = [
     "fastapi>=0.100",
-    "uvicorn[standard]>=0.22",
+    "uvicorn[standard]>=0.44.0",
 ]
 server = [
     "fastapi>=0.100",
-    "uvicorn[standard]>=0.22",
+    "uvicorn[standard]>=0.44.0",
 ]
 
 [tool.pytest.ini_options]
